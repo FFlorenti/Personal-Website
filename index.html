@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Florent Cakaj — Backend-leaning Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Florent Cakaj: backend-focused full-stack developer. Express, Prisma, PostgreSQL." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="scanline" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#top" class="logo"><span class="logo-name"><fc><span class="edit-me">Florent Cakaj</span></span></a>
+    <nav class="topnav">
+      <a href="#about">about</a>
+      <a href="#projects">projects</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO: boot sequence ============ -->
+  <section id="top" class="hero wrap">
+    <div class="terminal" role="img" aria-label="Terminal boot sequence introducing the developer">
+      <div class="terminal-titlebar">
+        <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+        <span class="terminal-path">bash — 80×24</span>
+      </div>
+      <div class="terminal-body" id="terminal-body">
+        <div class="line"><span class="prompt">$</span> whoami</div>
+        <div class="line out" id="line-name">Florent Cakaj</div>
+        <div class="line"><span class="prompt">$</span> cat role.txt</div>
+        <div class="line out">Backend-leaning full-stack developer</div>
+        <div class="line"><span class="prompt">$</span> ls -1 ./skills</div>
+        <div class="line out grid-out">node.js&nbsp;&nbsp;express&nbsp;&nbsp;postgresql&nbsp;&nbsp;prisma&nbsp;&nbsp;passport.js</div>
+        <div class="line"><span class="prompt">$</span> <span class="cursor" id="cursor">&nbsp;</span></div>
+      </div>
+    </div>
+
+    <p class="hero-sub">
+    I build the parts of the web that don't show up in a screenshot: auth flows, data models, the request that has to work every single time. This site is a log of that work.
+    </p>
+    <div class="hero-links">
+      <a class="btn btn-primary" href="#projects">→ see the work</a>
+      <a class="btn btn-ghost" href="#contact">get in touch</a>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="about wrap">
+    <h2 class="section-label">// about</h2>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p>
+          I got into backend development the way most people get into a language: by needing something to actually work. Somewhere between the fifth failed migration and the first time a session cookie behaved correctly, it stuck.
+        </p>
+        <p>
+          I like systems with clear edges — a schema that says exactly what it allows, an API that fails loudly instead of quietly, an auth flow that doesn't trust the client further than it has to. Most of what's on this page reflects that: real databases, real sessions, server-side logic doing the parts a browser shouldn't be trusted with.
+        </p>
+      
+      </div>
+
+      <div class="stack-card" aria-label="Technologies used across these projects">
+        <div class="stack-card-head">package.json</div>
+        <pre class="stack-code"><span class="tok-brace">{</span>
+  <span class="tok-key">"dependencies"</span>: <span class="tok-brace">{</span>
+    <span class="tok-key">"express"</span>:      <span class="tok-str">"^4.19.2"</span>,
+    <span class="tok-key">"prisma"</span>:       <span class="tok-str">"^5.18.0"</span>,
+    <span class="tok-key">"passport"</span>:     <span class="tok-str">"^0.7.0"</span>,
+    <span class="tok-key">"postgresql"</span>:   <span class="tok-str">"14 / 18"</span>,
+    <span class="tok-key">"bcryptjs"</span>:     <span class="tok-str">"^2.4.3"</span>,
+    <span class="tok-key">"ejs"</span>:          <span class="tok-str">"^3.1.10"</span>
+  <span class="tok-brace">}</span>,
+  <span class="tok-key">"devDependencies"</span>: <span class="tok-brace">{</span>
+    <span class="tok-key">"curiosity"</span>:    <span class="tok-str">"unbounded"</span>
+  <span class="tok-brace">}</span>
+<span class="tok-brace">}</span></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="projects wrap">
+    <h2 class="section-label">// projects — migration log</h2>
+    <p class="section-intro">Every project below actually ran through this command once. The line after it is what got built.</p>
+
+    <ul class="log">
+
+      <li class="log-entry">
+        <div class="log-cmd"><span class="prompt">$</span> npx prisma migrate dev --name <span class="tok-str">init</span> <span class="log-project">members-only</span></div>
+        <div class="log-result">
+          <span class="ok">✓</span>
+          <div>
+            <h3>Members Only</h3>
+            <p>A private clubhouse where anyone can read the wall, but only members can see who wrote what. Sign-up, a secret passcode to unlock membership, admin-only deletion.</p>
+            <div class="tags"><span>express</span><span>passport-local</span><span>postgresql</span><span>ejs</span><span>bcrypt</span></div>
+            <div class="log-links"><a href="https://github.com/FFlorenti/members-only" class="edit-me">github →</a></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="log-entry">
+        <div class="log-cmd"><span class="prompt">$</span> npx prisma migrate dev --name <span class="tok-str">init</span> <span class="log-project">file-uploader</span></div>
+        <div class="log-result">
+          <span class="ok">✓</span>
+          <div>
+            <h3>File Uploader</h3>
+            <p>A stripped-down Google Drive. Nested folders, file details, and real uploads streamed straight to Cloudinary — nothing touches local disk.</p>
+            <div class="tags"><span>express</span><span>prisma</span><span>multer</span><span>cloudinary</span></div>
+            <div class="log-links"><a href="https://github.com/FFlorenti/file-uploader" class="edit-me">github →</a></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="log-entry">
+        <div class="log-cmd"><span class="prompt">$</span> npx prisma migrate dev --name <span class="tok-str">init</span> <span class="log-project">blog-api</span></div>
+        <div class="log-result">
+          <span class="ok">✓</span>
+          <div>
+            <h3>Blog API</h3>
+            <p>A headless REST API with JWT auth, backing two separate static front ends — one for readers and commenters, one for the author's dashboard.</p>
+            <div class="tags"><span>express</span><span>jwt</span><span>prisma</span><span>vanilla js</span></div>
+            <div class="log-links"><a href="https://github.com/FFlorenti/blog-api" class="edit-me">github →</a></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="log-entry">
+        <div class="log-cmd"><span class="prompt">$</span> npx prisma migrate dev --name <span class="tok-str">init</span> <span class="log-project">photo-tagging</span></div>
+        <div class="log-result">
+          <span class="ok">✓</span>
+          <div>
+            <h3>Photo Tagging</h3>
+            <p>A "Where's Waldo"-style find-the-character game, with an original hand-drawn scene and a timer that's entirely server-authoritative — no client variable decides the score.</p>
+            <div class="tags"><span>express</span><span>prisma</span><span>svg</span><span>vanilla js</span></div>
+            <div class="log-links"><a href="https://github.com/FFlorenti/photo-tagging" class="edit-me">github →</a></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="log-entry">
+        <div class="log-cmd"><span class="prompt">$</span> npx prisma migrate dev --name <span class="tok-str">init</span> <span class="log-project">messaging-app</span></div>
+        <div class="log-result">
+          <span class="ok">✓</span>
+          <div>
+            <h3>Messaging App</h3>
+            <p>Direct messages between users, editable profiles with avatar uploads, and a lightweight polling loop that keeps a conversation feeling alive without websockets.</p>
+            <div class="tags"><span>express</span><span>prisma</span><span>passport</span><span>polling</span></div>
+            <div class="log-links"><a href="https://github.com/FFlorenti/messaging-app" class="edit-me">github →</a></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="log-entry">
+        <div class="log-cmd"><span class="prompt">$</span> npx prisma migrate dev --name <span class="tok-str">init</span> <span class="log-project">social-clone</span></div>
+        <div class="log-result">
+          <span class="ok">✓</span>
+          <div>
+            <h3>Social Clone</h3>
+            <p>Follow requests (not just follows), a feed scoped to accepted follows, likes, comments, and Gravatar-backed profiles — seeded with a few hundred fake interactions via Faker.</p>
+            <div class="tags"><span>express</span><span>prisma</span><span>passport</span><span>faker</span></div>
+            <div class="log-links"><a href="https://github.com/FFlorenti/Social-media-clone" class="edit-me">github →</a></div>
+          </div>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact wrap">
+    <h2 class="section-label">// contact</h2>
+    <p class="section-intro">Open to opportunities. The fastest way to reach me:</p>
+    <div class="contact-links">
+      <a class="contact-link" href="mailto:florent.cakaj5@gmail.com"><span class="contact-key">email</span> florent.cakaj5@gmail.com</a>
+      <a class="contact-link" href="https://github.com/FFlorenti" target="_blank" rel="noopener"><span class="contact-key">github</span> github.com/FFlorenti</a>
+      <a class="contact-link" href="https://www.linkedin.com/in/florent-cakaj-b06798350/" target="_blank" rel="noopener"><span class="contact-key">linkedin</span> linkedin.com/in/Florent Cakaj</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer wrap">
+  <p></p><span class="edit-me">Florent Cakaj</span> — built by hand, no template. <span id="year"></span></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
